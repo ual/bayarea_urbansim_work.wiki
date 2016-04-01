@@ -22,6 +22,9 @@ git remote -v
 # Add a remote:
 git remote add upstream https://github.com/udst/bayarea_urbansim.git
 
+# Edit a remote's url:
+git remote set-url upstream https://github.com/udst/bayarea_urbansim.git
+
 # To bring in changes from the master branch of the upstream repository:
 git fetch upstream
 git checkout master
