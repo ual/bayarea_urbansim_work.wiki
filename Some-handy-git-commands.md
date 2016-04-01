@@ -125,4 +125,13 @@ git push --set-upstream origin <new_branch>  # push the new branch, set local br
 # Clean up local repository after removing branches on Github:
 git remote prune origin
 
+# How to pull a branch from one repo to another:
+# - first, in the destination repo, add a remote for the source repo
+git remote add ual_archive https://github.com/ual/bayarea_urbansim_archive.git
+git fetch ual_archive  # fetch the remote
+# - then, check out the desired branch from the remote, giving it a new name for the destination repo
+git checkout -b ual-development ual_archive/development
+# - push the new branch to the origin of the destination repo
+git push origin ual-development
+
 ```
