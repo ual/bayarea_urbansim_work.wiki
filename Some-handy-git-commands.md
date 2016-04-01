@@ -43,6 +43,9 @@ git push
 git checkout arb-sam
 git merge arb-paul
 
+# Back out of a merge that involves unexpected conflicts
+git merge --abort
+
 # If there are merge conflicts, Git will automatically mark up the affected files with 
 # banners showing you the two alternatives; just open the file and clean it up
 
