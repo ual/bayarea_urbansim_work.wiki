@@ -1,7 +1,7 @@
 ```sh
 
 # Clone a repository from Github:
-git clone https://github.com/ual/bayarea_urbansim
+git clone https://github.com/ual/bayarea_urbansim.git
 cd bayarea_urbansim
 
 # In local copy of repo, the behind-the-scenes git stuff is stored in .git/
@@ -16,11 +16,11 @@ cat .git/config
 # If the Github repo has been forked from somewhere, you can set that up as another
 # remote, which is customarily called "upstream" but could be called anything
 
-# Add a remote:
-git remote add upstream https://github.com/udst/bayarea_urbansim
-
 # List remotes:
 git remote -v
+
+# Add a remote:
+git remote add upstream https://github.com/udst/bayarea_urbansim.git
 
 # To bring in changes from the master branch of the upstream repository:
 git fetch upstream
