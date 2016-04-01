@@ -19,6 +19,9 @@ cat .git/config
 # Add a remote:
 git remote add upstream https://github.com/udst/bayarea_urbansim
 
+# List remotes:
+git remote -v
+
 # To bring in changes from the master branch of the upstream repository:
 git fetch upstream
 git checkout master
@@ -115,5 +118,8 @@ git branch -m <old_branch> <new_branch>  # rename branch locally
 git push origin :<old_branch>  # delete the old branch
 git push --set-upstream origin <new_branch>  # push the new branch, set local branch to track new remote
 # other people will have to update their local copies
+
+# Clean up local repository after removing branches on Github:
+git remote prune origin
 
 ```
