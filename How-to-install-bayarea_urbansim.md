@@ -19,11 +19,10 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 * Add the cloned repos to your Python path
 
 * Add these files into bayarea_urbansim's data directory:  
-[2015_06_01_bayarea_v3.h5](https://www.dropbox.com/s/hcfe5fay6zfu9y6/2015_06_01_bayarea_v3.h5?dl=0)  
-[2015_06_01_osm_bayarea4326.h5](https://www.dropbox.com/s/a02r8hrq7bcy14m/2015_06_01_osm_bayarea4326.h5?dl=0)  
-[2015_08_13_zoning_parcels.csv](https://www.dropbox.com/s/f6pojfv9yj6t9ap/2015_08_13_zoning_parcels.csv?dl=0)  
-[2015_08_13_parcels_geography.csv](https://www.dropbox.com/s/lpnhpbpu57whm7w/2015_08_13_parcels_geography.csv?dl=0)  
-(Contact Sam Maurer if those links break)
+2015_06_01_bayarea_v3.h5  
+2015_06_01_osm_bayarea4326.h5  
+2015_08_13_zoning_parcels.csv  
+2015_08_13_parcels_geography.csv  
 
 * Switch to the `arb` branch of `bayarea_urbansim` and `urbansim_defaults`
 
