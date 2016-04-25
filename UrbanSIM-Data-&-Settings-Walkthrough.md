@@ -33,7 +33,7 @@ To be complete
 #### 1.2.2 Initiation & Population
 * [Some orca.tables are initialized in urbansim_defaults datasources.py file from local csv file from bayarea_urbansim data folder](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L114-L123)
 * [Some orca.tables are initialized in bayarea_urbansim- datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
-of existent orca tables.](https://github.com/ual/bayarea_urbansim/blob/master/datasources.py#L173-L201)
+of existent orca tables.](https://github.com/ual/bayarea_urbansim_work/wiki/UrbanSIM-Data-&-Settings-Walkthrough)
 
 #### 1.2.3 Usage
 To be complete
@@ -90,28 +90,28 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
 ```
 
 ### 1.3.3 usage
-*[Used on arb version of bayarea_urbansim code, used are input for certain functions defined as orca.step in models.py ](https://github.com/ual/bayarea_urbansim/blob/arb/models.py#L106-L137)
+*[Used on arb version of bayarea_urbansim code, used are input for certain functions defined as orca.step in models.py ](https://github.com/ual/bayarea_urbansim_archive/blob/arb/models.py#L106-L137)
 
 
 ## 2 settings:orca.injectable
 ###2.1 Aggregations
 list of strings, a.k.a a list of populated dataframes
 #### 2.1.1 Definition
-*[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
+*[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim_archive/blob/arb/configs/settings.yaml#L1-L9)
 
 
 ### 2.1.2 Initiation
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
 * [aggregation orca.injectable is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
-* [unit_aggregation orca.injectable is initiated in bayarea_urbansim arb version datasources.py file](https://github.com/ual/bayarea_urbansim/blob/arb/datasources.py#L331-L336)
+* [unit_aggregation orca.injectable is initiated in bayarea_urbansim arb version datasources.py file](https://github.com/ual/bayarea_urbansim_archive/blob/arb/datasources.py#L331-L336)
 * Here we do not need population ,since aggregation is in essence join_tbls : list of strings, a.k.a a list of populated dataframes to give neighborhood info
 
 ### 2.1.3 Usage
-* [called in bayarea_urbansim models.py](https://github.com/ual/bayarea_urbansim/blob/arb/models.py#L16-L24)
+* [called in bayarea_urbansim models.py](https://github.com/ual/bayarea_urbansim_archive/blob/arb/models.py#L16-L24)
 
 ###2.2 Other settings
 #### 2.2.1 definition
-* [defined in bayearea_urbansim configs folder settings.yaml file](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L12-L331)
+* [defined in bayearea_urbansim configs folder settings.yaml file](https://github.com/ual/bayarea_urbansim_archive/blob/arb/configs/settings.yaml#L12-L331)
 
 #### 2.2.2 initiation for urbansim project
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
