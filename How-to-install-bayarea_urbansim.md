@@ -4,7 +4,7 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 * Install the [Anaconda python distribution](https://www.continuum.io/downloads)
 
 * Install [udst/orca](https://github.com/udst/orca/), the orchestration manager for simulations:  
-`pip install orca`
+`conda install orca`
 
 * Install [udst/pandana](https://github.com/udst/pandana) for network aggregation:  
 `conda install --channel synthicity pandana `
@@ -12,11 +12,18 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 * Clone the [udst/urbansim](https://github.com/udst/urbansim/) repo and run the setup script:  
 `python setup.py develop`
 
-* Clone the development repos, or your forks of them:  
+* Clone the development repos:  
 [ual/urbansim_defaults](https://github.com/ual/urbansim_defaults)  
 [ual/bayarea_urbansim](https://github.com/ual/bayarea_urbansim)
 
-* Add the cloned repos to your Python path
+* Add the cloned repos to your Python path  
+E.g., create a text file called `git-directories.pth` with the following content:
+`/path/to/urbansim`  
+`/path/to/urbansim_defaults`  
+`/path/to/bayarea_urbansim`  
+Save the file into anaconda's `site-packages` folder, which might be in one of these locations:  
+`/Users/username/anaconda/lib/python2.7/site-packages/` (OS X)  
+`/home/username/anaconda2/lib/python2.7/site-packages/` (Linux)
 
 * Add these files into bayarea_urbansim's data directory:  
 2015_06_01_bayarea_v3.h5  
@@ -24,6 +31,8 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 2015_08_13_zoning_parcels.csv  
 2015_08_13_parcels_geography.csv  
 
-* Switch to the `arb` branch of `bayarea_urbansim` and `urbansim_defaults`
+* Switch to the `ual-development` branch of `bayarea_urbansim` and the `arb` branch of `urbansim_defaults`
 
 * Try running `Simulation.py` from `bayarea_urbansim`. It it doesn't crash, then everything is set up correctly
+
+* `run.py` is the MTC model, and `Simulation.py` is the UAL development model
