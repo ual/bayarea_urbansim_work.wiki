@@ -20,7 +20,7 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 `git clone https://github.com/ual/bayarea_urbansim.git`
 
 * Add the cloned repos to your Python path  
-E.g., create a text file called `git-directories.pth` with the following content:
+E.g., create a file called `git-directories.pth` with the following lines of text:
 `/path/to/urbansim`  
 `/path/to/urbansim_defaults`  
 `/path/to/bayarea_urbansim`  
