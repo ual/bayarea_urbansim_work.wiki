@@ -31,7 +31,13 @@ Save the file into anaconda's `site-packages` folder, which might be in one of t
 2015_08_13_zoning_parcels.csv  
 2015_08_13_parcels_geography.csv  
 
-* Switch to the `ual-development` branch of `bayarea_urbansim` and the `arb` branch of `urbansim_defaults`
+* Switch to the `ual-development` branch of `bayarea_urbansim`:  
+`cd path/to/bayarea_urbansim`  
+`git checkout ual-development`
+
+* Switch to the `arb` branch of `urbansim_defaults`:  
+`cd path/to/urbansim_defaults`  
+`git checkout arb`
 
 * Try running `Simulation.py` from `bayarea_urbansim`. It it doesn't crash, then everything is set up correctly
 
