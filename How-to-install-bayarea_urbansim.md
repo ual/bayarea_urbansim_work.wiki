@@ -14,9 +14,7 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 `git clone https://github.com/udst/urbansim.git`  
 `python setup.py develop`
 
-* Clone the development repos:  
-[ual/urbansim_defaults](https://github.com/ual/urbansim_defaults)  
-[ual/bayarea_urbansim](https://github.com/ual/bayarea_urbansim)  
+* Clone the development repos ([ual/urbansim_defaults](https://github.com/ual/urbansim_defaults), [ual/bayarea_urbansim](https://github.com/ual/bayarea_urbansim)):  
 `cd path/to/parent/directory`  
 `git clone https://github.com/ual/urbansim_defaults.git`  
 `git clone https://github.com/ual/bayarea_urbansim.git`
