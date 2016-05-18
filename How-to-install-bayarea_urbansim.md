@@ -37,7 +37,7 @@ Save the file into anaconda's `site-packages` folder, which might be in one of t
 
 * Switch to the `ual-development` branch of `bayarea_urbansim` and of `urbansim_defaults`:  
 `cd path/to/bayarea_urbansim`  
-`git checkout ual-development`
+`git checkout ual-development`  
 `cd ../urbansim_defaults`  
 `git checkout arb`
 
