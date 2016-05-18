@@ -7,9 +7,11 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 `conda install orca`
 
 * Install [udst/pandana](https://github.com/udst/pandana) for network aggregation:  
-`conda install --channel synthicity pandana `
+`conda install --channel synthicity pandana`
 
 * Clone the [udst/urbansim](https://github.com/udst/urbansim/) repo and run the setup script:  
+`cd path/to/parent/directory`  
+`git clone https://github.com/udst/urbansim.git`  
 `python setup.py develop`
 
 * Clone the development repos:  
