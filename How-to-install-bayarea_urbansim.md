@@ -27,7 +27,8 @@ E.g., create a file called `git-directories.pth` with the following lines of tex
 `/path/to/bayarea_urbansim`  
 Save the file into anaconda's `site-packages` folder, which might be in one of these locations:  
 `/Users/username/anaconda/lib/python2.7/site-packages/` (OS X)  
-`/home/username/anaconda2/lib/python2.7/site-packages/` (Linux)
+`/home/username/anaconda2/lib/python2.7/site-packages/` (Linux)  
+`C:\Users\Username\Anaconda2\Lib\site-packages` (Windows)
 
 * Add these files into bayarea_urbansim's data directory:  
 2015_06_01_bayarea_v3.h5  
