@@ -135,6 +135,12 @@ git fetch ual_archive  # fetch the remote
 # - then, check out the desired branch from the remote, giving it a new name for the destination repo
 git checkout -b ual-development ual_archive/development
 # - push the new branch to the origin of the destination repo
-git push origin ual-development
+git push origin url-development
 
+# Squash together the last X commits 
+# (this is a bad idea if anybody else might have a local copy of the commits)
+git reset --hard HEAD~X
+git merge --squash HEAD@{1}
+git commit -a -m "New message"
+git push -f
 ```
