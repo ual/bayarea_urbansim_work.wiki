@@ -25,7 +25,7 @@ git remote add upstream https://github.com/udst/bayarea_urbansim.git
 # Edit a remote's url:
 git remote set-url upstream https://github.com/udst/bayarea_urbansim.git
 
-# To bring in changes from the master branch of the upstream repository:
+# "Rebasing" re-writes the history of commits in a branch to begin from a newer codebase:
 git fetch upstream
 git checkout master
 git rebase upstream/master
@@ -38,8 +38,7 @@ git checkout arb
 git rebase master
 git push
 
-# Use "merge" to bring in changes without keeping any of the history, for example if
-# there are two branches being worked on in parallel with conflicting histories:
+# "Merging" generally seems cleaner and less prone to error:
 git checkout arb-sam
 git merge arb-paul
 
