@@ -142,4 +142,7 @@ git reset --hard HEAD~X
 git merge --squash HEAD@{1}
 git commit -a -m "New message"
 git push -f
+
+# Revert changes to just one file in a commit
+git checkout <good_commit_hash> -- <file>
 ```
